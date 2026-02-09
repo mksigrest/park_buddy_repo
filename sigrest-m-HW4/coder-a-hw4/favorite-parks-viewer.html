@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Favorite Parks Viewer</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+  <script type="module" src="src/parks-viewer.js"></script>
+  <script type="module">
+    import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.10.0/firebase-app.js';
+    import { getDatabase, ref, update, increment } from 'https://www.gstatic.com/firebasejs/10.10.0/firebase-database.js';
+  </script>
+</head>
+<body class="section">
+  <div class="container">
+    <h1 class="title">Favorite Parks - Admin View</h1>
+    <p class="subtitle">List of all parks and how many times they’ve been favorited by users.</p>
+    
+    <table class="table is-fullwidth is-striped">
+      <thead>
+        <tr>
+          <th>Park ID</th>
+          <th>Park Name</th>
+          <th>Favorites</th>
+        </tr>
+      </thead>
+      <tbody id="favoritesTableBody">
+        
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>
